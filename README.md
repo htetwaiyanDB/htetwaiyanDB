@@ -2,7 +2,7 @@
 
 **Full-Stack Web & Mobile Software Engineer** · Yangon, Myanmar
 
-I build production web, mobile, and commerce systems around real business workflows, from APIs and payment integrations to deployment and support. I co-founded [Winter Arc Myanmar](https://winterarc.asia/) and bring banking and POS systems experience to application support and client delivery.
+I build production web, mobile, and commerce systems around real business workflows, from APIs and payment integrations to deployment and support. I also bring banking and POS systems experience to application support and client delivery.
 
 ## Tech Stack
 
