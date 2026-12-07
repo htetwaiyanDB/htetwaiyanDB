@@ -8,7 +8,7 @@ I’m a Full-stack software engineer who builds and supports web, mobile, and co
 
 **Backend**
 
-![PHP](https://img.shields.io/badge/PHP%208.2%20%2F%208.3-777BB4?style=flat-square&logo=php&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Medusa v2](https://img.shields.io/badge/Medusa%20v2-000000?style=flat-square)
