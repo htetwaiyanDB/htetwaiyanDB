@@ -54,7 +54,6 @@ Multi-branch dental clinic management with financial workflows designed around h
 
 - **Tech Stack:** React, TypeScript, Supabase
 - **Key Features / Business Impact:** Treatment-time doctor commission snapshots preserve the agreed rate; proportional payment ledgers allocate partial payments; monthly reconciliation reports bring clinic finances together.
-- **Demo:** Available on request. <!-- Add [Live Demo](YOUR_DENTAL_CLOUD_PRO_URL) when a public demo is available. -->
 
 ### Maxx Moto E-Commerce Platform
 
@@ -62,7 +61,6 @@ Motorcycle parts storefront and custom commerce backend built for finding compat
 
 - **Tech Stack:** Medusa v2, Node.js, TypeScript, PostgreSQL, React, Docker, Nginx
 - **Key Features / Business Impact:** Motorcycle model compatibility search helps buyers find the right parts; phone OTP authentication and localized checkout support the purchase flow.
-- **Demo:** Available on request. <!-- Add [Live Demo](YOUR_MAXX_MOTO_URL) when a public demo is available. -->
 
 ### Flex Used Market
 
@@ -70,7 +68,6 @@ Secondhand marketplace mobile app with a multilingual admin dashboard and contro
 
 - **Tech Stack:** React Native, Expo, React, TypeScript
 - **Key Features / Business Impact:** Location-based listings support local discovery; KBZPay payment verification, escrow workflows, and moderation controls support safer marketplace operations.
-- **Demo:** Available on request. <!-- Add [Live Demo](YOUR_FLEX_USED_MARKET_URL) when a public demo is available. -->
 
 ### Unity Fitness Gym Management System & Mobile App
 
@@ -78,7 +75,6 @@ Gym operations platform with an Android app published on Google Play.
 
 - **Tech Stack:** Laravel, MySQL, React, React Native
 - **Key Features / Business Impact:** RFID attendance tracking connects physical check-ins to the management system; role-based performance optimizations support staff workflows.
-- **App:** Play Store link available on request. <!-- Add [Play Store](YOUR_UNITY_FITNESS_PLAY_STORE_URL) when the listing URL is available. -->
 
 ### Vision POS / Custom Business Solutions
 
@@ -86,7 +82,6 @@ Point-of-sale and business workflows built for day-to-day operations and integra
 
 - **Tech Stack:** Project-specific backend and mobile integration; framework details available on request.
 - **Key Features / Business Impact:** Authentication protects access to POS workflows; formatted receipts support transactions; mobile integration extends the system beyond the counter.
-- **Demo:** Available on request. <!-- Add [Live Demo](YOUR_VISION_POS_URL) when a public demo is available. -->
 
 ## GitHub Activity
 
@@ -98,7 +93,6 @@ Recruiters hiring for **Full-Stack, Laravel, or Application Support** roles: I w
 
 Businesses planning **custom web, mobile, commerce, or POS software**: connect with me through [Winter Arc Myanmar](https://winterarc.asia/) to discuss your project.
 
-- **Email:** [Add your email address]
-- **LinkedIn:** [Add your LinkedIn profile URL]
-- **Portfolio:** [Add your portfolio URL]
-- **GitHub:** [@htetwaiyanDB](https://github.com/htetwaiyanDB)
+- Email: hwyyy22@gmail.com
+- LinkedIn: https://www.linkedin.com/in/htet-wai-yan-db
+- GitHub: [@htetwaiyanDB](https://github.com/htetwaiyanDB)
