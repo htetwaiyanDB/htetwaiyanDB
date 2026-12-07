@@ -2,7 +2,7 @@
 
 **Full-Stack Web & Mobile Software Engineer** · Yangon, Myanmar
 
-I’m a Yangon-based software engineer who builds and supports web, mobile, and commerce applications using Laravel, React, TypeScript, and relational databases. My work includes REST APIs, payment and POS integrations, deployment, and technical support for banking and POS systems. I’m open to mid-level Full-Stack, Laravel, and Application Support roles.
+I’m a Full-stack software engineer who builds and supports web, mobile, and commerce applications using Laravel, React, TypeScript, and relational databases. My work includes REST APIs, payment and POS integrations, deployment, and technical support for banking and POS systems. I’m open to mid-level Full-Stack software engineer roles.
 
 ## Tech Stack
 
